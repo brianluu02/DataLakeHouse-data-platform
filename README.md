@@ -3,10 +3,11 @@ This project is designed to construct a data lakehouse. This data lakehouse will
 
 Minio will provide distributed object storage to store the data, Delta Lake will provide ACID-compliant transactions for managing the data, Spark will enable distributed computing for analytics, Presto will provide fast SQL queries, and Hive Metastore will provide a unified catalog for the data. This data lakehouse will enable organizations to quickly and easily access and analyze valuable data, allowing them to make better data-driven decisions.
 
-# DataLakeHouse
-Tiểu Luận Chuyên Ngành
+# DataLakeHouse DataFlatform 
+<!-- <img width="1486" height="767" alt="image" src="https://github.com/user-attachments/assets/a0c1c69b-9734-4179-afcf-2e4d4a285e09" /> -->
+
 ### System Architecture
-![image](https://github.com/nguyenthanhhungDE/DataLakeHouse/assets/134383281/9cce1acf-b865-4ec5-9897-d846e2909b1b)
+![image](https://github.com/user-attachments/assets/a0c1c69b-9734-4179-afcf-2e4d4a285e09)
 ### Data Quality
 ![image](https://github.com/nguyenthanhhungDE/DataLakeHouse/assets/134383281/7d84a555-1442-4099-a1b8-3a296c3c614a)
 ###### 🥉 𝗕𝗿𝗼𝗻𝘇𝗲 𝗟𝗮𝘆𝗲𝗿: Đây là nơi đầu tiên tiếp nhận dữ liệu thô. Có thể coi đây như là môi trường tự nhiên của dữ liệu, chưa được chạm vào và xử lý.
