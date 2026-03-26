@@ -16,7 +16,7 @@ Minio will provide distributed object storage to store the data, Delta Lake will
 ###### 🥈 𝗦𝗶𝗹𝘃𝗲𝗿 𝗟𝗮𝘆𝗲𝗿: Sau khi trải qua quá trình clean, validation và schema systematization, dữ liệu sẽ được chuyển đến Lớp Bạc. Tại đây, dữ liệu được mài giũa và chuẩn bị sẵn sàng để Analysis, trở thành nguồn tài nguyên đáng tin cậy cho những hiểu biết sâu sắc hơn.
 ###### 🥇 𝗚𝗼𝗹𝗱 𝗟𝗮𝘆𝗲𝗿: Đây là giai đoạn tinh chế cuối cùng, nơi dữ liệu được aggregated, modeled, and tailored (điều chỉnh) để phù hợp với các kịch bản kinh doanh khác nhau. Trong Lớp Vàng, dữ liệu đạt được giá trị cao nhất, trở thành nguồn tài nguyên trực tiếp và thiết yếu cho strategic decision-making.
 #### Lakehouse Architecture:
-![image](https://github.com/nguyenthanhhungDE/DataLakeHouse/assets/134383281/4b626f3c-539e-4afa-9fcb-6f96605f267a)
+![image](https://github.com/user-attachments/assets/46b2fef0-b101-4fac-95b0-7fe959fb4c4c )
 #### Prepare infrastructure
 docker compose up -d
 # 1.WorkFlow
@@ -27,7 +27,7 @@ Bronze Layer: Storing raw data.
 Silver Layer: Storing cleansed and conformed data.
 Gold Layer: Storing curated business-level tables.
 # 2.Loading Strategy
-![image](https://github.com/nguyenthanhhungDE/DataLakeHouse/assets/134383281/5002dd16-50f3-470a-a30d-bf36ca4ccb20)
+![image](https://github.com/user-attachments/assets/757b6ef2-84bf-4590-a2f5-f41e1d8f13ac )
 Trong lĩnh vực cơ sở dữ liệu, các thuật ngữ "append", "overwrite", và "upsert" đều liên quan đến cách thức xử lý dữ liệu khi thêm mới hoặc cập nhật dữ liệu trong một tập hợp đã tồn tại. Dưới đây là sự khác biệt chính giữa chúng:
 
 + Append (Thêm mới):
@@ -43,7 +43,7 @@ Nếu dữ liệu mới không tồn tại, nó sẽ được thêm mới vào t
 Về mặt chức năng, append giữ nguyên dữ liệu đã có và chỉ thêm mới dữ liệu mới, overwrite ghi đè hoàn toàn lên dữ liệu đã có, trong khi upsert kết hợp cả việc cập nhật và thêm mới.
 
 Trong kiến trúc Data Lakehouse, có thể sử dụng các chiến lược khác nhau cho các lớp dữ liệu khác nhau như bạn đã nêu. Cụ thể:
-![image](https://github.com/nguyenthanhhungDE/DataLakeHouse/assets/134383281/ede03e55-1231-4d04-aa99-db770883a842)
+![image](https://github.com/user-attachments/assets/e796ee53-d028-4e23-aef7-ad5c0891f75d)
 
 
 + Lớp Bronze:
@@ -55,28 +55,5 @@ Có thể sử dụng chiến lược overwrite để cập nhật dữ liệu t
 + Lớp Gold:
 Đây thường là lớp dữ liệu đã được xử lý hoàn chỉnh và được sử dụng cho mục đích phân tích và báo cáo.
 Có thể sử dụng chiến lược upsert để cập nhật dữ liệu trong lớp Gold, kết hợp cả việc cập nhật dữ liệu đã tồn tại và thêm mới dữ liệu khi cần thiết.
-# Data Lineage:
-Bronze -> Silver -> Gold -> Platitum
-![image](https://github.com/nguyenthanhhungDE/DataLakeHouse/assets/134383281/3a53a80b-4ea1-4c91-8c81-a0ea879e987f)
-+ Bronze:
-![image](https://github.com/nguyenthanhhungDE/DataLakeHouse/assets/134383281/08550af1-47e7-49ef-8489-d4042e8e4467)
-+ Silver:
-![image](https://github.com/nguyenthanhhungDE/DataLakeHouse/assets/134383281/722a58ee-97cd-4a82-b54c-04f324f1f3f8)
-+ Gold:
-![image](https://github.com/nguyenthanhhungDE/DataLakeHouse/assets/134383281/4e530209-b520-4108-a82e-cf88a5e54dc2)
-
-
-
-
-
-
-5. File Format: We store data in the data lake in file formats such as Parquet.
-5.Visualize the data using metabase
-![z5079403472495_9bdee68cd5aed330cc4dc38517df3666](https://github.com/nguyenthanhhungDE/DataLakeHouse/assets/134383281/36e3ea76-765d-4e74-b4b4-bb1e3f262d5b)
-![z5079403467324_439a49510a0dde79139ff679b4ae57e2](https://github.com/nguyenthanhhungDE/DataLakeHouse/assets/134383281/36c76d89-d28f-463f-b222-2ff74936c890)
-![z5079403470972_4e6625fb275595a235924b5f94a35b94](https://github.com/nguyenthanhhungDE/DataLakeHouse/assets/134383281/5a5820e0-6b67-45b1-8984-ad39d8a03ac5)
-
-
-6.Create a book recommendation app using streamlit
 
 
