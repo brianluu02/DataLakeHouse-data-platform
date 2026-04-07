@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 #Introduce
 This project is designed to construct a data lakehouse. This data lakehouse will enable organizations to store, manage, and analyze large datasets in a cost-effective, secure, and scalable manner. The data lakehouse will provide a centralized repository for all data, allowing users to easily access and query the data with a unified interface.
 
@@ -18,6 +17,7 @@ Minio will provide distributed object storage to store the data, Delta Lake will
 ###### 🥇 𝗚𝗼𝗹𝗱 𝗟𝗮𝘆𝗲𝗿: Đây là giai đoạn tinh chế cuối cùng, nơi dữ liệu được aggregated, modeled, and tailored (điều chỉnh) để phù hợp với các kịch bản kinh doanh khác nhau. Trong Lớp Vàng, dữ liệu đạt được giá trị cao nhất, trở thành nguồn tài nguyên trực tiếp và thiết yếu cho strategic decision-making.
 #### Lakehouse Architecture:
 ![image](https://github.com/user-attachments/assets/46b2fef0-b101-4fac-95b0-7fe959fb4c4c )
+
 #### Prepare infrastructure
 docker compose up -d
 # 1.WorkFlow
